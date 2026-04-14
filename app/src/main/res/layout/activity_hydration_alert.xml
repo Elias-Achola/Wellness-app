@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@color/bg"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".HydrationAlert">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hydration alert"
+            android:textSize="30sp"
+            android:textColor="@color/black"
+            android:textAlignment="center"
+            android:textStyle="bold"/>
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/image5"
+            android:layout_margin="10dp"
+            android:scaleType="center"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/hydrate"
+            android:textColor="@color/black"
+            android:layout_margin="10dp"
+            android:textSize="24sp"/>
+    </LinearLayout>
+
+    <string name="healthy_recipes_string">1. Fruit salad and a mix of fresh fruits like bananas, apples and oranges. \n\n
+        2. Grilled chicken\nLow fat grilled served with vegetables.\n\n
+        3. Vegetable Stir\nFry Carrots, broccoli and peppers cooked lightly.\n\n
+        4. Oatmeal Breakfast\nRich in protein and easy to prepare.\n\n
+        5. Avocado Toast\nWhole grain bread topped with avocado.</string>
+    <string name="NutritionalAdvice">
+        Tips on Nutrition.\n\n
+        1. Eat a balanced diet\nInclude carbohydrates, proteins and healthy fats in every meal.\n\n
+        2. Stay Hydrated\nDrink plenty of water throughout the day to support body functions.\n\n
+        3. Eat more fruits and vegetables\nThey are rich in vitamins, minerals and fiber.\n\n
+        4. Choose whole grains\nFor brown rice, oats and whole wheat instead of refined grains.\n\n
+        5. Limit Sugar Intake\nReduce consumption of sugary drinks and snacks.
+    </string>
+    <string name="meditation">
+        1. Find a quiet space\nChoose a calm and peaceful place where you will not be disturbed.\n\n
+        2. Sit comfortably\nSit in a relaxed position with your back straight.\n\n
+        3. Focus on your breath\nBreathe in slowly through your nose and out through your mouth.\n\n
+        4. Be present\nLet go of your thoughts and worries of the future and stay in the moment.\n\n
+        5. Start small\nBegin with 5-10 minutes and gradually increase your time.\n\n
+        6. Use a calm mindset\nDo not force your thoughts away-just observe them and let them pass.\n\n
+        7. Practise regularly\nMeditate daily to build consistency and mental clarity.\n\n
+        8. Relax your body\nRelease tension from your shoulders, neck and face.\n\n
+        9. Try guided meditation\nListen to calming instructions if you are a beginner.\n\n
+        10. End gently\nSlowly open your eyes and take a moment before returning tp your day.
+
+    </string>
+    <string name="Startex">1. Start Small and Slow:\n Avoid overexertion by starting with light-intensity workouts, such as short, fast-paced walks, before increasing intensity.\n\n
+        2. Choose Enjoyable Activities:\n Select workouts you look forward to—like dancing, swimming, or hiking—to make consistency easier, notes The Old Farmers Almanac.\n\n
+        3. Prioritize Consistency Over Intensity:\n It is better to do a small amount of activity consistently than a high-intensity workout infrequently.\n\n
+        4. Make it a Daily Routine:\n Schedule workouts like appointments. Even 10-minute, bite-sized sessions added up throughout the day are effective.\n\n
+        5. Focus on Proper Form:\n Learn correct techniques early to maximize results and prevent injuries, as suggested by Lifecare Physiotherapy.\n\n
+        6. Set SMART Goals:\n Define specific, measurable, achievable, relevant, and time-based goals to keep yourself on track, recommends Carondelet Health Network.\n\n
+        7. Stay Hydrated and Fuel Properly:\n Drink plenty of water and ensure proper nutrition to support muscle repair, says Dr Gs Fitness Tips.\n\n
+        8. Find a Partner or Community:\n Use a workout buddy or join a class for motivation and accountability, notes Places Leisure and Brown University Health.\n\n
+        9. Listen to Your Body:\n Rest when needed to prevent burnout. If an activity feels too hard, reduce the intensity, advises Denton Physio Technology.\n\n
+        10. Track Your Progress:\n Use apps, fitness trackers, or a simple journal to monitor your improvement and celebrate milestones, as suggests by The Cavalier Daily.\n\n
+    </string>
+    <string name="hydrate">
+        Hydration Reminder\n\n
+        1. Drink water regularly throughout the day.\n\n
+        2. Do not wait until you feel thirsty.\n\n
+        3. Carry a water bottle with you.\n\n
+        4. Take small sips often to stay refreshed.\n\n
+        5. Stay hydrated for bette health and focus.\n\n
+    </string>
+    <!--    <string name="Motivation">Daily Motivation\n\n-->
+    <!--        1. Start your day positive:\nSet a clear intention for the day ahead.\n\n-->
+    <!--        2. Believe in yourself:\nTrust your abilities and stay confident.\n\n-->
+    <!--        3. Take small steps:\nProgress is made one step at a time.\n\n-->
+    <!--        4. Stay focused:\nAvoid distractions and keep your goal set in mind.\n\n-->
+    <!--        5. Embrace challenges:\nSee obstacles as opportunities to grow.\n\n-->
+    <!--        6. Keep learning:\nEvery day is a chance to improve yourself.\n\n-->
+    <!--        7. Stay consistent:\nSuccess comes from daily effort.\n\n-->
+    <!--        8. Practise gratitude:\nAppreciate whatever you have and your progress.\n\n-->
+    <!--        9. Stay Strong:\nDo not give up even whenever things get tough.(Give down,give sideways.)\n\n-->
+    <!--        10. End the day proud:\nreflect on what you achieved today.\n\n-->
+    <!--    </string>-->
+    <!--    <string name="goals">Daily Goals\n\n-->
+    <!--        1. Set clear goals\nDecide what you want to achieve today.\n\n-->
+    <!--        2. Prioritize tasks:\nFocus on the most important things first.\n\n-->
+    <!--        3. Break it down:\nDivide big tasks into smaller steps.\n\n-->
+    <!--        4. Stay organized:\nKeep a list to track your progress.\n\n-->
+    <!--        5. Manage your time:\nAllocate time wisely to each task.\n\n-->
+    <!--        6. Avoid procrastination:\nStart tasks without unnecessary delays.\n-->
+    <!--        7. Stay focused:\nMinimize distractions while working.\n\n-->
+    <!--        8. Review progress:\nCheck what you have completed during the day.\n\n-->
+    <!--        9. Adjust when needed:\nBe flexible and adjust your plans if necessary.\n\n-->
+    <!--        10. Celebrate achievements:\nAcknowledge your accomplishments whether big or small.-->
+    <!--    </string>-->
+    <!--    <string name="check">Check Progress\n\n-->
+    <!--        1. Review your tasks:\nLook at what you have planned for the day.\n\n-->
+    <!--        2. Mark completed items:\nIdentify what you have already finished.\n\n-->
+    <!--        3. Measure your progress:\nSee how far you have come towards your goals.\n\n-->
+    <!--        4. Stay honest:\nBe realistic about your performance.\n\n-->
+    <!--        5. Identify challenges:\nNote any difficulties you have faced.\n\n-->
+    <!--        6. Learn from mistakes:\nUnderstand what did not work and why.\n\n-->
+    <!--        7. Adjust your plan:\nMake changes to improve your workflow.\n\n-->
+    <!--        8. Stay motivated:\nFocus on progress and not perfection.\n\n-->
+    <!--        9. Plan next steps:\nPrepare what to do next.\n\n-->
+    <!--        10. Celebrate small wins:\nAppreciate every bit of progress you made.-->
+
+    <!--    </string>-->
+
+</ScrollView>
